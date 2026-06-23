@@ -1,0 +1,21 @@
+.idea/
+.vscode/
+
+# Rust build outputs
+target/
+**/target/
+
+# Logs and local profiling artifacts
+logs/
+**/logs/
+*.log
+*.profraw
+*.profdata
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local recovery and temporary build directories
+target-*/
+lrs-sd - */

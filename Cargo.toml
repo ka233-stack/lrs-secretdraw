@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "lrs-sd",
+    "llring",
+]
+resolver = "2"
+
+[profile.dev]
+opt-level = 3

@@ -1,0 +1,32 @@
+[package]
+name = "lrs_sd"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+criterion = { version = "0.5.0", features = ["html_reports"] }
+ark-std = { version = "0.5.0", features = ["print-trace"] }
+ark-ec = "0.5"
+ark-ff = "0.5"
+ark-poly = "0.5"
+ark-bn254 = "0.5"
+ark-bls12-381 = "0.5"
+ark-serialize = "0.5"
+ark-msm = { version = "0.3.0-alpha.1" }
+rand = { version = "0.8.5" }
+rayon = { version = "1.5.1" }
+rand_chacha = "0.3.1"
+digest = "0.10.7"
+blake2 = "0.10.6"
+
+[features]
+asm = ["ark-ff/asm"]
+parallel = []
+
+
+[dev-dependencies]
+criterion = "0.5"
+[[bench]]
+name = "lrs_sd"
+harness = false
+
